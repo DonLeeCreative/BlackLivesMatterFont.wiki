@@ -1,6 +1,7 @@
 Welcome to the BlackLivesMatterFont wiki!
 
-![](https://freight.cargo.site/w/1920/q/75/i/111aa27b7fa476ba0cc18dd026e65ec3315a423f43d1ed37a92ed2f836340101/BLM1.png)
+
+
 ![](https://freight.cargo.site/w/1920/q/75/i/111aa27b7fa476ba0cc18dd026e65ec3315a423f43d1ed37a92ed2f836340101/BLM1.png)
 ![](https://freight.cargo.site/w/1500/q/75/i/0c14ab9edcc5f164df95b9f452e036378e2a30d9b1f7cb1d64d2ccb76aee3abd/BLM2.png)
 ![](https://freight.cargo.site/w/600/q/94/i/91db175e0c3ea89294fe4abeccbbc8792ae1e9fc77e5fed63909badcde02de9a/BLM-GIF-2.gif)
